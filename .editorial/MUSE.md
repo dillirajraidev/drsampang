@@ -19,6 +19,7 @@ Do not create duplicate scheduled tasks or force a weak article to meet a quota.
 Record actual publication timestamp, never predate a draft.
 
 ## Topic clusters and micro-niches
+The publication navigation has five public clusters: AI & Tools; Technology, Science & Innovation; Social Media Growth; Creator Business & Monetization; Digital Skills. Marketing/SEO is a supporting micro-topic and existing service, not a main publication navigation category. Science belongs under the technology cluster. Keep existing article URLs and category data. Focus search research on the five public clusters.
 AI: practical tools, prompts, productivity, safe workflows, learning.
 Technology: phones, browsers, PC, apps, web hosting, useful tech tips.
 Social: Facebook page growth, profile/page optimization, authentic engagement,
