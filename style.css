@@ -30,3 +30,6 @@
 
 /* Focused publication navigation */
 @media(min-width:1100px){.pub-navlinks{justify-content:flex-start;gap:18px}.pub-navlinks a{font-size:14px}}.topic-detail .end-links{margin-top:15px}.topic-detail span[id]{scroll-margin-top:90px}
+
+/* Membership links remain available on narrow screens. */
+.pub-mast-actions{gap:12px;flex-wrap:wrap}.member-join{border:1px solid #c0d3e0;border-radius:8px;padding:7px 10px}.pub-mast-actions .member-entry{display:inline-flex;align-items:center}@media(max-width:700px){.pub-masthead{flex-wrap:wrap;gap:12px}.pub-mast-actions{width:100%;gap:12px;justify-content:flex-start}.pub-mast-actions .language{margin-left:auto}.pub-mast-actions .member-entry{font-size:12px}.pub-mast-actions .member-join{padding:5px 8px}}

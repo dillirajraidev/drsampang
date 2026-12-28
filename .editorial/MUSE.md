@@ -2,7 +2,7 @@
 Website: https://drsampang.pages.dev/
 Repository: https://github.com/dillirajraidev/drsampang
 Host: Cloudflare Pages (main branch). This is a technology and creator-skills
-publication. The professional portfolio remains separately at /profile.
+publication. The professional portfolio remains separately at /profile and is accessible to verified members. /members and /login/ are member-only or authentication routes: never publish them in sitemap or change the authentication code. Public articles and source citations remain open.
 
 ## Daily editorial plan
 Goal: 3–5 useful, independently researched articles per day, not filler.
