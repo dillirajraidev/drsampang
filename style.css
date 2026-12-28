@@ -7,3 +7,5 @@
 
 /* Separate campaign budget and service-fee currencies. */
 .money-field{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:8px;align-items:center}.money-field input,.money-field select{min-width:0}.money-note{margin:0;color:var(--body);font-size:13px;line-height:1.5}@media(max-width:380px){.money-field{grid-template-columns:minmax(0,1fr) 106px}.money-field select{padding-inline:8px}}
+
+.service-detail-link{display:inline-block;font-size:14px;color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px;margin-top:12px}.service-detail-link+.service-link{margin-top:4px;padding-top:7px}.service-detail a:not(.primary):not(.back),.service-related a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}.service-detail .tip h2{margin-top:0}.service-detail .tip ul{margin-bottom:0}.service-lang{border:1px solid var(--border);padding:5px 8px;border-radius:5px;font-weight:700}@media(max-width:620px){.service-nav{flex-wrap:wrap;gap:8px;padding-block:10px}.service-nav .blog-simple-nav{flex-wrap:wrap;justify-content:flex-start}}
