@@ -9,7 +9,11 @@ from time import mktime
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://drsampang.pages.dev"
 LAYOUT=json.loads((ROOT/'.editorial/layout.json').read_text())
-CATS={'marketing':'Digital Marketing','social':'Social Media','ai':'Artificial Intelligence','technology':'Technology','science':'Science & Innovation','business':'Blogging & Online Business','education':'Education & Digital Skills','world':'World News & Public Policy'}
+PUBLIC_CATS={'ai':'AI & Tools','technology':'Technology, Science & Innovation','social':'Social Media Growth','business':'Creator Business & Monetization'}
+# Legacy category URLs remain available; new articles must use the four public categories.
+CATS={**PUBLIC_CATS,'marketing':'Digital Marketing','science':'Science & Innovation','education':'Education & Digital Skills','world':'World News & Public Policy'}
+ALIASES={'science':'technology','marketing':'business'}
+def public_category(key):return ALIASES.get(key,key)
 def e(x):return escape(str(x),quote=True)
 def url(slug):return f'{BASE}/blog/{slug}'
 def metadata(title,desc,canonical,image=None):
@@ -21,7 +25,8 @@ def validate(d,slug):
  assert d['status']=='published','Move reviewed articles to posts only after approval.'
  assert d['reviewed_by'].strip() and d['reviewed_by']!='AI', 'Human reviewer required'
  assert d['review_notes'].strip(),'Review notes required'
- assert d['category'] in CATS and d['language'] in ('en','ne')
+ assert d['category'] in PUBLIC_CATS, 'New posts must match one of the four current public categories.'
+ assert d['language'] in ('en','ne')
  assert d['type'] in ('BlogPosting','NewsArticle','Article')
  for k in ['title','description','author','keyword','image_alt','image_credit']:
   assert isinstance(d[k],str) and d[k].strip(),f'Missing {k}'
@@ -50,7 +55,7 @@ def article(d):
  schema={'@context':'https://schema.org','@type':d['type'],'headline':title,'description':d['description'],'author':{'@type':'Person','name':d['author']},'datePublished':d['published'],'dateModified':d['modified'],'image':BASE+d['image'],'inLanguage':d['language'],'mainEntityOfPage':canonical,'publisher':{'@type':'Organization','name':'D. Sampang | Digital Marketing & Media'}}
  return wrap(title,d['description'],canonical,body,d['language'],'<meta property="og:type" content="article"><script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')+'</script>',d['image'])
 def card(d):
- slug=d['slug'];return f'<article class="article-card" data-category="{e(d["category"])}"><div class="article-thumb marketing"><img loading="lazy" decoding="async" src="{e(d["image"])}" alt="{e(d["image_alt"])}"></div><div class="article-content"><small>{e(CATS[d["category"]])}</small><h2>{e(d["title"])}</h2><p>{e(d["description"])}</p><a href="/blog/{e(slug)}">Read article</a></div></article>'
+ slug=d['slug'];return f'<article class="article-card" data-category="{e(public_category(d["category"]))}"><div class="article-thumb marketing"><img loading="lazy" decoding="async" src="{e(d["image"])}" alt="{e(d["image_alt"])}"></div><div class="article-content"><small>{e(CATS[public_category(d["category"])])}</small><h2>{e(d["title"])}</h2><p>{e(d["description"])}</p><a href="/blog/{e(slug)}">Read article</a></div></article>'
 legacy=[
  {'slug':'google-ads-basics','title':'Planning your first Google Ads campaign','description':'A practical preparation checklist for setting up a campaign with a clear goal, budget and measurement plan.','category':'marketing','image':'/marketing.webp','image_alt':'Illustrative marketing workspace'},
  {'slug':'social-media-optimization','title':'A practical social media optimization checklist','description':'Improve your brand profile, content planning and engagement before spending on promotion.','category':'social','image':'/marketing.webp','image_alt':'Illustrative marketing workspace'},
@@ -85,16 +90,16 @@ s=index.read_text()
 block='<!-- GENERATED CARDS START -->'+''.join(card(d) for d in posts)+'<!-- GENERATED CARDS END -->'
 if '<!-- GENERATED CARDS START -->' in s:s=re.sub(r'<!-- GENERATED CARDS START -->.*?<!-- GENERATED CARDS END -->',lambda _:block,s,flags=re.S)
 else:s=s.replace('<div class="articles">','<div class="articles">'+block,1)
-category_links='<div class="category-links">'+''.join(f'<a href="/blog/category/{k}">{e(v)}</a>' for k,v in CATS.items() if any(x['category']==k for x in all_posts))+'</div>'
+category_links='<div class="category-links">'+''.join(f'<a href="/blog/category/{k}">{e(v)}</a>' for k,v in PUBLIC_CATS.items() if any(public_category(x['category'])==k for x in all_posts))+'</div>'
 if '<!-- CATEGORY LINKS START -->' in s:s=re.sub(r'<!-- CATEGORY LINKS START -->.*?<!-- CATEGORY LINKS END -->',lambda _:'<!-- CATEGORY LINKS START -->'+category_links+'<!-- CATEGORY LINKS END -->',s,flags=re.S)
 else:s=s.replace('<div class="blog-tools">','<!-- CATEGORY LINKS START -->'+category_links+'<!-- CATEGORY LINKS END --><div class="blog-tools">',1)
-buttons='<!-- FILTERS START -->'+''.join(f'<button class="filter-btn" data-filter="{k}" aria-pressed="false">{e(v)}</button>' for k,v in CATS.items())+'<!-- FILTERS END -->'
+buttons='<!-- FILTERS START -->'+''.join(f'<button class="filter-btn" data-filter="{k}" aria-pressed="false">{e(v)}</button>' for k,v in PUBLIC_CATS.items())+'<!-- FILTERS END -->'
 if '<!-- FILTERS START -->' in s:s=re.sub(r'<!-- FILTERS START -->.*?<!-- FILTERS END -->',lambda _:buttons,s,flags=re.S)
 else:s=re.sub(r'(<button class="filter-btn" data-filter="all".*?</button>).*?(</div><p id="empty")',lambda m:m[1]+buttons+m[2],s,count=1,flags=re.S)
 if 'href="/feed.xml" title="Digital Insights RSS"' not in s:s=s.replace('</head>','<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Digital Insights RSS"></head>')
 write(index,s)
 for k,v in CATS.items():
- items=[d for d in all_posts if d['category']==k]
+ items=[d for d in all_posts if (public_category(d['category'])==k if k in PUBLIC_CATS else d['category']==k)]
  if not items:continue
  body=f'<a class="back" href="/blog/">All articles</a><h1>{e(v)}</h1><p class="intro">Explore guides and articles in {e(v)}.</p><div class="articles">'+''.join(card(d) for d in items)+'</div>'
  write(ROOT/f'blog/category/{k}.html',wrap(v,f'{v} articles and practical guides.',f'{BASE}/blog/category/{k}',body))

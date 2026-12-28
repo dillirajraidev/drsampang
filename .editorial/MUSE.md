@@ -18,21 +18,37 @@ is required before publication; if review is pending, hold the article.
 Do not create duplicate scheduled tasks or force a weak article to meet a quota.
 Record actual publication timestamp, never predate a draft.
 
-## Topic clusters and micro-niches
-The publication navigation has five public clusters: AI & Tools; Technology, Science & Innovation; Social Media Growth; Creator Business & Monetization; Digital Skills. Marketing/SEO is a supporting micro-topic and existing service, not a main publication navigation category. Science belongs under the technology cluster. Keep existing article URLs and category data. Focus search research on the five public clusters.
-AI: practical tools, prompts, productivity, safe workflows, learning.
-Technology: phones, browsers, PC, apps, web hosting, useful tech tips.
-Social: Facebook page growth, profile/page optimization, authentic engagement,
-Stories, Reels, Instagram and TikTok content, content calendars.
-Creator skills: mobile photography, lighting, audio, storytelling, editing,
-thumbnails, scripting, captions and accessibility.
-YouTube: channel setup, production basics, Shorts, search discovery, analytics,
-monetization eligibility and policies using verified official sources.
-Blogging: content writing, research, publishing, niche selection, micro-niches,
-internal links, ethical monetization, free hosting.
-Marketing: Google Ads, YouTube Ads, SEO, keyword research, analytics, campaign
-planning, ethical audience growth.
-Science and education: credible research explainers, courses and learning paths.
+## Mandatory category alignment (current navigation)
+Before EVERY scheduled run, fetch and read the latest main version of this file and
+.editorial/layout.json. The four public editorial categories (exact display name
+and required article JSON key) are:
+- AI & Tools — `ai`: AI tools, prompts, responsible automation, productivity,
+  practical AI research and genuine product updates.
+- Technology, Science & Innovation — `technology`: phones, computers, apps,
+  software, web technology, credible science and innovations. Do not create a
+  separate science category.
+- Social Media Growth — `social`: Facebook, Instagram, TikTok, authentic audience
+  growth, Reels, Stories, content calendars, mobile photography, video and
+  community management when directly useful for social media.
+- Creator Business & Monetization — `business`: YouTube creators, blogging,
+  content writing, creator workflows, ethical monetization, affiliate disclosure,
+  ad-policy explainers, practical SEO/discoverability where directly relevant.
+
+For each slot select exactly ONE of these four, matching search intent and real
+reader need; record the exact category name and its JSON key in the draft.
+Maintain a rolling rotation across all four categories; aim for one distinct
+article per category each day with four slots, without sacrificing quality.
+If fewer approved articles are available, rotate missing categories into the
+next day. Do not repeat the same angle or keyword intent. An optional fifth
+article must belong to one of these four and have a distinct worthwhile topic.
+Digital Skills is removed as a PUBLIC category; structured tutorials, notebooks,
+videos and practice materials belong in the separate member Learning Hub.
+Do NOT create new public category keys for education/Digital Skills, marketing/SEO,
+science, world news or politics. Do not alter the Learning Hub, login or member
+materials. Existing legacy article URLs and archives remain available, but are
+not valid categories for new posts. If the navigation changes again, follow its
+current names and corresponding permitted keys or ask the owner before posting.
+
 Prioritize useful evergreen how-to guides, then clearly verified timely stories.
 Choose topics with evidence of reader need. Do not make up trends, search
 volume, keyword difficulty, CPC, income or ranking predictions.

@@ -5,4 +5,4 @@ document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',(
 
 const menu=document.querySelector(".menu"),navigation=document.querySelector("#navigation");if(menu&&navigation)menu.addEventListener("click",()=>{const open=navigation.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});
 
-const requestedCategory=new URLSearchParams(location.search).get("category");if(requestedCategory&&search){const b=[...document.querySelectorAll("[data-filter]")].find(x=>x.dataset.filter===requestedCategory);if(b)b.click()}
+const requestedCategory=new URLSearchParams(location.search).get("category");if(requestedCategory&&search){const b=[...document.querySelectorAll("[data-filter]")].find(x=>x.dataset.filter===({science:"technology",marketing:"business"}[requestedCategory]||requestedCategory));if(b)b.click()}
