@@ -1,0 +1,18 @@
+name: Editorial generation check
+on:
+  pull_request:
+    paths:
+      - '.editorial/**'
+      - 'blog/**'
+      - 'feed.xml'
+      - 'sitemap.xml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate approved content and generated files
+        run: python3 .editorial/build.py --check

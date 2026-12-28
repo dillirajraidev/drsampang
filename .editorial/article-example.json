@@ -1,0 +1,26 @@
+{
+  "slug": "example-article",
+  "status": "draft",
+  "category": "ai",
+  "language": "en",
+  "type": "BlogPosting",
+  "title": "Example title — replace with the real article",
+  "description": "Describe the article accurately.",
+  "intro": "Answer the reader's main question.",
+  "author": "Actual author name",
+  "reviewed_by": "",
+  "review_notes": "",
+  "published": "",
+  "modified": "",
+  "keyword": "primary search phrase",
+  "keywords": ["relevant long-tail phrase"],
+  "image": "/marketing.webp",
+  "image_alt": "Illustrative digital marketing workspace",
+  "image_credit": "Existing illustrative artwork",
+  "ai_assisted": true,
+  "sections": [
+    {"heading": "First useful section", "paragraphs": ["Replace with original research."]},
+    {"heading": "Second useful section", "paragraphs": ["Add practical information."]}
+  ],
+  "sources": [{"title": "Replace with real source title", "url": "https://example.com"}]
+}
