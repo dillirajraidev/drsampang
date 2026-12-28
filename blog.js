@@ -4,3 +4,5 @@ function setLang(v){lang=v==='ne'?'ne':'en';document.documentElement.lang=docume
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));applyFilter()}));if(search)search.addEventListener('input',applyFilter);try{setLang(localStorage.getItem('ds-language')||'en')}catch{setLang('en')}
 
 const menu=document.querySelector(".menu"),navigation=document.querySelector("#navigation");if(menu&&navigation)menu.addEventListener("click",()=>{const open=navigation.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});
+
+const requestedCategory=new URLSearchParams(location.search).get("category");if(requestedCategory&&search){const b=[...document.querySelectorAll("[data-filter]")].find(x=>x.dataset.filter===requestedCategory);if(b)b.click()}

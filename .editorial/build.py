@@ -46,7 +46,7 @@ def article(d):
   body+=f'<h2>{e(sec["heading"])}</h2>'+''.join(f'<p>{e(x)}</p>' for x in sec['paragraphs'])
  body+='<h2>Sources</h2><ul>'+''.join(f'<li><a href="{e(x["url"])}" rel="noopener noreferrer">{e(x["title"])}</a></li>' for x in d['sources'])+'</ul>'
  if d['ai_assisted']:body+='<p class="tip">AI-assisted preparation; reviewed before publication.</p>'
- body+='<div class="end-links"><a href="/editorial">Editorial policy</a><a href="/blog/">More articles</a></div>'
+ body+='<div class="end-links"><a href="/editorial">Editorial policy</a><a href="/topics#'+e(d['category'])+'">Explore related topics</a><a href="/blog/">More articles</a></div>'
  schema={'@context':'https://schema.org','@type':d['type'],'headline':title,'description':d['description'],'author':{'@type':'Person','name':d['author']},'datePublished':d['published'],'dateModified':d['modified'],'image':BASE+d['image'],'inLanguage':d['language'],'mainEntityOfPage':canonical,'publisher':{'@type':'Organization','name':'D. Sampang | Digital Marketing & Media'}}
  return wrap(title,d['description'],canonical,body,d['language'],'<meta property="og:type" content="article"><script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<','\\u003c')+'</script>',d['image'])
 def card(d):
@@ -72,6 +72,13 @@ for f in sorted((ROOT/'.editorial/posts').glob('*.json')):
 posts.sort(key=lambda d:(d['published'],d['slug']),reverse=True)
 for d in posts:write(ROOT/f'blog/{d["slug"]}.html',article(d))
 all_posts=posts+legacy
+# Publication homepage: static, crawler-visible latest article cards.
+home=ROOT/'index.html'
+h=home.read_text()
+if '<!-- HOME ARTICLES START -->' in h:
+ block='<!-- HOME ARTICLES START -->'+''.join(card(d) for d in all_posts[:6])+'<!-- HOME ARTICLES END -->'
+ h=re.sub(r'<!-- HOME ARTICLES START -->.*?<!-- HOME ARTICLES END -->',lambda _:block,h,flags=re.S)
+ write(home,h)
 # Static listing, without removing existing bilingual cards.
 index=ROOT/'blog/index.html'
 s=index.read_text()
