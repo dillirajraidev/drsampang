@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "ai-prompting",
+    "category": "AI & Tools",
+    "title": "Write a better AI prompt",
+    "title_ne": "AI लाई स्पष्ट Prompt दिन सिक्नुहोस्",
+    "goal": "Turn a vague request into a specific, reusable prompt.",
+    "ne": "अस्पष्ट प्रश्नलाई उद्देश्य, सन्दर्भ र अपेक्षित नतिजासहित स्पष्ट बनाउने।",
+    "color": "#70d8cb",
+    "steps": [
+      [
+        "Start with a vague request",
+        "Write a Facebook post.",
+        "What is missing? Audience, goal, tone and length."
+      ],
+      [
+        "Add context",
+        "Audience: Nepali small business owners",
+        "Goal: introduce a new local handmade product."
+      ],
+      [
+        "Set the format",
+        "Write 3 short captions in simple Nepali.",
+        "Include one clear call to action. Avoid invented claims."
+      ],
+      [
+        "Review the result",
+        "Check facts, language and audience fit.",
+        "Revise one constraint and compare the new answer."
+      ]
+    ],
+    "example": "Act as a content editor. Write three short Nepali Facebook captions for a local handmade product. Audience: small-business customers in Nepal. Tone: friendly and factual. Use a clear call to action. Do not invent prices or claims.",
+    "practice": [
+      "Write a vague prompt and label what information is missing.",
+      "Define your goal, audience, context and output format.",
+      "Try the example, change one constraint, then compare the two results.",
+      "Verify any facts against a reliable source before publishing."
+    ],
+    "practice_ne": [
+      "आफ्नो कामको एउटा छोटो अस्पष्ट Prompt लेख्नुहोस्।",
+      "उद्देश्य, लक्षित पाठक, सन्दर्भ र नतिजाको ढाँचा स्पष्ट गर्नुहोस्।",
+      "दुई संस्करणको नतिजा तुलना गरी सुधार्नुहोस्।",
+      "प्रकाशनअघि तथ्य र स्रोत जाँच गर्नुहोस्।"
+    ],
+    "duration_seconds": 24
+  },
+  {
+    "slug": "facebook-growth",
+    "category": "Social Media Growth",
+    "title": "Improve your Facebook presence",
+    "title_ne": "फेसबुक पेज सुधार र ग्रोथ",
+    "goal": "Audit a creator or business page and plan useful posts.",
+    "ne": "पेजको परिचय, सामग्री र प्रतिक्रिया सुधार गरी साप्ताहिक योजना बनाउने।",
+    "color": "#85baff",
+    "steps": [
+      [
+        "Audit the profile",
+        "Name, bio, profile photo and contact link",
+        "Make the purpose immediately clear."
+      ],
+      [
+        "Choose three content pillars",
+        "Teach  |  Show  |  Answer",
+        "Pick questions your audience actually asks."
+      ],
+      [
+        "Build a weekly plan",
+        "Mon: tip  •  Wed: demo  •  Fri: Q&A",
+        "Use one clear action in every post."
+      ],
+      [
+        "Review meaningful signals",
+        "Saves, relevant comments, link clicks",
+        "Compare the results and improve the next post."
+      ]
+    ],
+    "example": "Monday: share one photo tip. Wednesday: post a 20-second workflow demo. Friday: answer one reader question. Ask readers what they want to learn next.",
+    "practice": [
+      "List your page's audience, purpose, bio and contact path.",
+      "Write three content pillars and two topics for each.",
+      "Create a three-post schedule for the next seven days.",
+      "Record reach, saves, relevant comments and clicks; compare after one week."
+    ],
+    "practice_ne": [
+      "पेजको उद्देश्य, पाठक र परिचय जाँच गर्नुहोस्।",
+      "तीन मुख्य विषय र हरेकका दुई आइडिया लेख्नुहोस्।",
+      "सात दिनका लागि तीन पोस्ट योजना बनाउनुहोस्।",
+      "एक हप्तापछि वास्तविक नतिजा र सुधार लेख्नुहोस्।"
+    ],
+    "duration_seconds": 24
+  },
+  {
+    "slug": "reel-creation",
+    "category": "Creator Skills",
+    "title": "Make a clear 20-second Reel",
+    "title_ne": "२० सेकेन्डको रिल बनाउने अभ्यास",
+    "goal": "Plan a short vertical video with a hook, demonstration and ending.",
+    "ne": "सुरुमा आकर्षक प्रश्न, बीचमा देखाउने काम र अन्त्यमा स्पष्ट सन्देशसहित रिल तयार पार्ने।",
+    "color": "#f4b777",
+    "steps": [
+      [
+        "Choose one useful idea",
+        "Example: take a brighter phone photo",
+        "One video, one audience problem."
+      ],
+      [
+        "Write a three-part script",
+        "0–3s: hook  •  3–15s: demo",
+        "15–20s: result and one next step."
+      ],
+      [
+        "Record vertical footage",
+        "9:16 • steady phone • clean audio",
+        "Use window light and keep text readable."
+      ],
+      [
+        "Edit and check",
+        "Trim pauses, add captions, preview",
+        "Use original or licensed visuals and audio."
+      ]
+    ],
+    "example": "Hook: Your phone photos look dark? Demo: stand facing a window and tap to focus. Result: show before and after. Ending: try this with your next photo.",
+    "practice": [
+      "Write a three-second hook and one practical tip.",
+      "Outline or sketch three shots, including a before/after scene.",
+      "Record a vertical test clip and review lighting and sound.",
+      "Trim to 20 seconds, add captions and check rights before posting."
+    ],
+    "practice_ne": [
+      "तीन सेकेन्डको आकर्षक सुरुवात लेख्नुहोस्।",
+      "तीन दृश्यको सूची र पहिले/पछिको तुलना बनाउनुहोस्।",
+      "ठाडो भिडियो खिचेर उज्यालो र ध्वनि जाँच गर्नुहोस्।",
+      "सम्पादन, क्याप्सन र प्रतिलिपि अधिकार जाँच गर्नुहोस्।"
+    ],
+    "duration_seconds": 24
+  },
+  {
+    "slug": "youtube-start",
+    "category": "Creator Business",
+    "title": "Plan your first YouTube video",
+    "title_ne": "पहिलो युट्युब भिडियोको योजना",
+    "goal": "Choose a searchable topic, write an outline and prepare publishing assets.",
+    "ne": "खोज्न मिल्ने विषय, शीर्षक, स्क्रिप्ट र थम्बनेलको योजना बनाउने।",
+    "color": "#f2a0a4",
+    "steps": [
+      [
+        "Identify a real question",
+        "How do I make a clear phone video?",
+        "Choose a topic you can explain from experience."
+      ],
+      [
+        "Outline the video",
+        "Hook → 3 steps → practical example",
+        "Use a clear result and skip unnecessary filler."
+      ],
+      [
+        "Prepare title and thumbnail",
+        "Title: 3 tips for clearer phone videos",
+        "Thumbnail: readable words + honest visual."
+      ],
+      [
+        "Publish, then learn",
+        "Check captions, description and visibility",
+        "Review watch time and audience feedback later."
+      ]
+    ],
+    "example": "Title: How to record clearer phone videos for beginners. Opening: show one common mistake. Sections: light, stability, sound. End: one practice challenge.",
+    "practice": [
+      "Write five audience questions and pick one you can answer well.",
+      "Draft a title, thumbnail message and three-step outline.",
+      "Make a shot list and test camera, microphone and light.",
+      "After publishing, review audience retention and comments without assuming guaranteed growth."
+    ],
+    "practice_ne": [
+      "पाठकका पाँच प्रश्न लेखेर एउटा विषय रोज्नुहोस्।",
+      "शीर्षक, थम्बनेल सन्देश र तीन चरणको स्क्रिप्ट तयार गर्नुहोस्।",
+      "क्यामेरा, माइक्रोफोन र उज्यालो परीक्षण गर्नुहोस्।",
+      "प्रकाशनपछि वास्तविक प्रतिक्रिया र हेराइ समय समीक्षा गर्नुहोस्।"
+    ],
+    "duration_seconds": 24
+  },
+  {
+    "slug": "blog-seo",
+    "category": "Content & Digital Skills",
+    "title": "Write a useful search-friendly blog",
+    "title_ne": "खोजमैत्री ब्लग लेख्ने अभ्यास",
+    "goal": "Create an article that answers a real question, with clear structure and sources.",
+    "ne": "पाठकको प्रश्न, लङ-टेल कीवर्ड, शीर्षक, स्रोत र आन्तरिक लिङ्क सही ढंगले प्रयोग गर्ने।",
+    "color": "#98d8a0",
+    "steps": [
+      [
+        "Start with search intent",
+        "How to take good phone photos indoors",
+        "Choose one specific reader question."
+      ],
+      [
+        "Organize the answer",
+        "Title → short answer → 3 useful steps",
+        "Use natural keywords and descriptive headings."
+      ],
+      [
+        "Add original value",
+        "Show a simple example and photo checklist",
+        "Use reliable sources and descriptive image alt text."
+      ],
+      [
+        "Review before publishing",
+        "Check facts, links, mobile layout and title",
+        "Publish for people; indexing and rankings are not guaranteed."
+      ]
+    ],
+    "example": "Main query: how to take good phone photos indoors. Article: short answer, window lighting, stable grip, focus and exposure, practical checklist, source notes and related guide.",
+    "practice": [
+      "Choose a short-tail topic and three specific long-tail questions.",
+      "Write a useful title, short answer and three headings.",
+      "Add an original example, descriptive image alt text and relevant internal link.",
+      "Verify sources and facts, review mobile readability, then publish."
+    ],
+    "practice_ne": [
+      "एउटा सामान्य विषय र तीन लङ-टेल प्रश्न बनाउनुहोस्।",
+      "शीर्षक, छोटो उत्तर र तीन उपशीर्षक लेख्नुहोस्।",
+      "मौलिक उदाहरण, राम्रो alt text र आन्तरिक लिंक राख्नुहोस्।",
+      "तथ्य, स्रोत र मोबाइलमा पढ्न मिल्ने अवस्था जाँच गर्नुहोस्।"
+    ],
+    "duration_seconds": 24
+  }
+]
