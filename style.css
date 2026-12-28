@@ -33,3 +33,6 @@
 
 /* Membership links remain available on narrow screens. */
 .pub-mast-actions{gap:12px;flex-wrap:wrap}.member-join{border:1px solid #c0d3e0;border-radius:8px;padding:7px 10px}.pub-mast-actions .member-entry{display:inline-flex;align-items:center}@media(max-width:700px){.pub-masthead{flex-wrap:wrap;gap:12px}.pub-mast-actions{width:100%;gap:12px;justify-content:flex-start}.pub-mast-actions .language{margin-left:auto}.pub-mast-actions .member-entry{font-size:12px}.pub-mast-actions .member-join{padding:5px 8px}}
+
+/* A single membership call to action in the publication header. */
+.pub-mast-actions .member-join{background:#123f61;color:white;border-color:#123f61;padding:9px 15px;font-weight:750}.pub-mast-actions .member-join:hover{background:#20577c;color:white}@media(max-width:700px){.pub-mast-actions{width:auto;margin-left:auto;gap:8px}.pub-mast-actions .member-join{padding:7px 11px}.pub-mast-actions .language{margin-left:0}}
